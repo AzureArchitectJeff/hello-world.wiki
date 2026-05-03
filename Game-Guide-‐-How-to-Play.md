@@ -34,3 +34,5 @@ The goal of the game is to match patterns and earn points by clearing them succe
 
 ## 🔁 Restarting
 If the game ends, you can restart and try again to improve your score.
+
+..
